@@ -1,4 +1,4 @@
-<img src="brand/icon/icon-ask-maurice-128.png" align="left" width="128" hspace="16" alt="ask-maurice icon">
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="ask-maurice icon">
 
 <h3>ask-maurice</h3>
 
